@@ -69,6 +69,8 @@ CPU 내부에서 데이터를 일시적으로 저장하는 장치이다. 메모�
 
 # 프로그램 실행 예제
 ## 예제 상의 메모리 구조
+<img width="187" height="666" alt="image" src="https://github.com/user-attachments/assets/b8546c49-d94e-48f5-9299-5922f4e5ed6f" />
+
 키는 주소, 값은 저장된 데이터이다.
 ```
 ...
